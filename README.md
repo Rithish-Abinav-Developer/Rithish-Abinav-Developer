@@ -96,13 +96,21 @@ I enjoy combining engineering fundamentals, creative problem-solving, and AI-pow
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rithish-Abinav-Developer&show_icons=true&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/Rithish-Abinav-Developer">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rithish-Abinav-Developer&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Rithish-Abinav-Developer&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+
+</a>
+
+<a href="https://github.com/Rithish-Abinav-Developer">
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rithish-Abinav-Developer&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+</a>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Rithish-Abinav-Developer&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com/?user=Rithish-Abinav-Developer&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -112,7 +120,9 @@ I enjoy combining engineering fundamentals, creative problem-solving, and AI-pow
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Rithish-Abinav-Developer&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub Trophies" />
+  <a href="https://github.com/Rithish-Abinav-Developer">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Repositories-181717?style=for-the-badge&logo=github" />
+  </a>
 
 </div>
 
